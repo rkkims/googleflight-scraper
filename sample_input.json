@@ -1,8 +1,8 @@
 {
   "origin": "YVR",
   "destination": "NRT",
-  "departure_date": "2027-01-12",
-  "return_date": "2027-01-19",
+  "departure_date": "2027-01-13",
+  "return_date": "2027-01-20",
   "passengers": {
     "adult": 1
   },
